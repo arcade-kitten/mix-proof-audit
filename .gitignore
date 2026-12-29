@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.wav
+*.mp3
+*.flac
+*.aiff
+*.ogg
+*.flp
+*.rpp
+*.env
+.env*
+*.tmp
+examples/local-fixtures/

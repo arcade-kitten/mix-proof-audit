@@ -1,0 +1,218 @@
+{
+  "a": {
+    "checks": {
+      "channels": {
+        "actual": 2,
+        "expected": 2,
+        "pass": true
+      },
+      "frames": {
+        "actual": 48000,
+        "expected": 48000,
+        "pass": true
+      },
+      "no_full_scale": {
+        "actual": 0,
+        "pass": true
+      },
+      "sample_rate": {
+        "actual": 48000,
+        "expected": 48000,
+        "pass": true
+      }
+    },
+    "format": {
+      "bits": 16,
+      "channels": 2,
+      "duration_seconds": 1.0,
+      "encoding": "pcm",
+      "frames": 48000,
+      "sample_rate": 48000
+    },
+    "listening_status": "NOT_HEARD",
+    "loudness": {
+      "ffmpeg_version": "9.1-essentials_build-www.gyan.dev",
+      "integrated_lufs": -39.19,
+      "loudness_range_lu": 0.0,
+      "method": "ffmpeg loudnorm input readings",
+      "status": "measured",
+      "true_peak_dbtp": -17.64
+    },
+    "measurements": {
+      "channel_peak_dbfs": [
+        -18.26779887263511,
+        -18.26779887263511
+      ],
+      "frames": 48000,
+      "full_scale_frames": 0,
+      "full_scale_samples": 0,
+      "mono_fold_rms_delta_db": 0.0,
+      "rms_dbfs": -45.2574989159953,
+      "sample_peak_dbfs": -18.26779887263511,
+      "stereo_pearson_correlation": 1
+    },
+    "schema": "mix-proof-audit/1",
+    "sections": {
+      "first": {
+        "channel_peak_dbfs": [
+          -18.26779887263511,
+          -18.26779887263511
+        ],
+        "end_frame_exclusive": 24000,
+        "frames": 24000,
+        "full_scale_frames": 0,
+        "full_scale_samples": 0,
+        "mono_fold_rms_delta_db": 0.0,
+        "rms_dbfs": -45.2574989159953,
+        "sample_peak_dbfs": -18.26779887263511,
+        "start_frame": 0,
+        "stereo_pearson_correlation": 1
+      },
+      "second": {
+        "channel_peak_dbfs": [
+          -18.26779887263511,
+          -18.26779887263511
+        ],
+        "end_frame_exclusive": 48000,
+        "frames": 24000,
+        "full_scale_frames": 0,
+        "full_scale_samples": 0,
+        "mono_fold_rms_delta_db": 0.0,
+        "rms_dbfs": -45.2574989159953,
+        "sample_peak_dbfs": -18.26779887263511,
+        "start_frame": 24000,
+        "stereo_pearson_correlation": 1
+      }
+    },
+    "source_bytes": 192044,
+    "source_sha256": "ce1929e9bac7f4abd8751b909e9b1f388d47685a903ea224b083cfa12b034bb5",
+    "status": "measured_only",
+    "tool_version": "0.1.0"
+  },
+  "b": {
+    "checks": {
+      "channels": {
+        "actual": 2,
+        "expected": 2,
+        "pass": true
+      },
+      "frames": {
+        "actual": 48000,
+        "expected": 48000,
+        "pass": true
+      },
+      "no_full_scale": {
+        "actual": 0,
+        "pass": true
+      },
+      "sample_rate": {
+        "actual": 48000,
+        "expected": 48000,
+        "pass": true
+      }
+    },
+    "format": {
+      "bits": 16,
+      "channels": 2,
+      "duration_seconds": 1.0,
+      "encoding": "pcm",
+      "frames": 48000,
+      "sample_rate": 48000
+    },
+    "listening_status": "NOT_HEARD",
+    "loudness": {
+      "ffmpeg_version": "9.1-essentials_build-www.gyan.dev",
+      "integrated_lufs": -35.16,
+      "loudness_range_lu": 0.0,
+      "method": "ffmpeg loudnorm input readings",
+      "status": "measured",
+      "true_peak_dbtp": -11.62
+    },
+    "measurements": {
+      "channel_peak_dbfs": [
+        -12.247198959355487,
+        -12.247198959355487
+      ],
+      "frames": 48000,
+      "full_scale_frames": 0,
+      "full_scale_samples": 0,
+      "mono_fold_rms_delta_db": 0.0,
+      "rms_dbfs": -41.278098829274924,
+      "sample_peak_dbfs": -12.247198959355487,
+      "stereo_pearson_correlation": 0.9999999999999999
+    },
+    "schema": "mix-proof-audit/1",
+    "sections": {
+      "first": {
+        "channel_peak_dbfs": [
+          -18.26779887263511,
+          -18.26779887263511
+        ],
+        "end_frame_exclusive": 24000,
+        "frames": 24000,
+        "full_scale_frames": 0,
+        "full_scale_samples": 0,
+        "mono_fold_rms_delta_db": 0.0,
+        "rms_dbfs": -45.2574989159953,
+        "sample_peak_dbfs": -18.26779887263511,
+        "start_frame": 0,
+        "stereo_pearson_correlation": 1
+      },
+      "second": {
+        "channel_peak_dbfs": [
+          -12.247198959355487,
+          -12.247198959355487
+        ],
+        "end_frame_exclusive": 48000,
+        "frames": 24000,
+        "full_scale_frames": 0,
+        "full_scale_samples": 0,
+        "mono_fold_rms_delta_db": 0.0,
+        "rms_dbfs": -39.236899002715674,
+        "sample_peak_dbfs": -12.247198959355487,
+        "start_frame": 24000,
+        "stereo_pearson_correlation": 1
+      }
+    },
+    "source_bytes": 192044,
+    "source_sha256": "cd40a10bbb1a07e17d80ba886bdc480738e54651e20cc278bc065da5039af569",
+    "status": "measured_only",
+    "tool_version": "0.1.0"
+  },
+  "comparison": {
+    "alignment_status": "NOT_VERIFIED",
+    "format_matches": {
+      "channels": true,
+      "frames": true,
+      "sample_rate": true
+    },
+    "interpretation": "Differences are B minus A; matching duration is not proof of musical alignment.",
+    "same_file_bytes": false,
+    "sections": {
+      "first": {
+        "mono_fold_rms_delta_db_delta": 0.0,
+        "rms_dbfs_delta": 0.0,
+        "sample_peak_dbfs_delta": 0.0,
+        "stereo_pearson_correlation_delta": 0
+      },
+      "second": {
+        "mono_fold_rms_delta_db_delta": 0.0,
+        "rms_dbfs_delta": 6.020599913279625,
+        "sample_peak_dbfs_delta": 6.020599913279625,
+        "stereo_pearson_correlation_delta": 0
+      }
+    },
+    "whole_file": {
+      "integrated_lufs_delta": 4.030000000000001,
+      "mono_fold_rms_delta_db_delta": 0.0,
+      "rms_dbfs_delta": 3.979400086720375,
+      "sample_peak_dbfs_delta": 6.020599913279625,
+      "stereo_pearson_correlation_delta": -1.1102230246251565e-16,
+      "true_peak_dbtp_delta": 6.020000000000001
+    }
+  },
+  "listening_status": "NOT_HEARD",
+  "schema": "mix-proof-audit/1",
+  "status": "measured_only",
+  "tool_version": "0.1.0"
+}

@@ -1,0 +1,20 @@
+test_anti_phase (test_audit.AuditTests.test_anti_phase) ... ok
+test_cli_gate_and_no_overwrite (test_audit.AuditTests.test_cli_gate_and_no_overwrite) ... ok
+test_constant_stereo_dc_correlation_undefined (test_audit.AuditTests.test_constant_stereo_dc_correlation_undefined) ... ok
+test_errors (test_audit.AuditTests.test_errors) ... ok
+test_extensible_pcm24 (test_audit.AuditTests.test_extensible_pcm24) ... ok
+test_ffmpeg_not_found (test_audit.AuditTests.test_ffmpeg_not_found) ... ok
+test_format_mismatch (test_audit.AuditTests.test_format_mismatch) ... ok
+test_near_antiphase_direct_energy (test_audit.AuditTests.test_near_antiphase_direct_energy) ... ok
+test_pcm16_in_phase (test_audit.AuditTests.test_pcm16_in_phase) ... ok
+test_pcm32_and_float64 (test_audit.AuditTests.test_pcm32_and_float64) ... ok
+test_pcm8_mono_odd_padding (test_audit.AuditTests.test_pcm8_mono_odd_padding) ... ok
+test_rails_pcm_and_float (test_audit.AuditTests.test_rails_pcm_and_float) ... ok
+test_sections_and_delta (test_audit.AuditTests.test_sections_and_delta) ... ok
+test_silence_null (test_audit.AuditTests.test_silence_null) ... ok
+test_tiny_identical_variation_around_large_dc (test_audit.AuditTests.test_tiny_identical_variation_around_large_dc) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.343s
+
+OK
